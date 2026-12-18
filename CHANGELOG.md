@@ -2,6 +2,14 @@
 
 <!-- version list -->
 
+## v0.1.8 (2026-12-18)
+
+### Bug Fixes
+
+- Runs on arkitekt 19.9, rekuest 19.7 and mikro 16.2
+  ([`fa63c6a`](https://github.com/arkitektio/fairino-controller/commit/fa63c6a2b7eada61448c9549d1bf7811fd899e05))
+
+
 ## v0.1.7 (2026-11-25)
 
 ### Bug Fixes
